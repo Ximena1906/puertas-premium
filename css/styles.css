@@ -42,7 +42,7 @@ a{color:#F4B350}a:hover{color:#F2EFEA}
 .door{zoom:.5}.tall{height:440px!important;max-width:none!important}
 .full{width:100%;justify-content:center!important;box-sizing:border-box}
 .mq{font-size:24px!important;gap:32px!important}.fab{width:56px!important;height:56px!important;right:16px!important;bottom:16px!important}
-.gap{gap:36px!important}.brand-name{font-size:18px!important}
+.gap{gap:36px!important}.brand-name{font-size:15px!important}
 }
 /* Botón de WhatsApp por encima del letrero de Netlify */
 .fab{bottom:88px!important}

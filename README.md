@@ -1,6 +1,6 @@
-# Puertas Premium by Ilitia
+# Puertas Exclusivas by Ilitia
 
-Sitio web de **Puertas Premium**, la línea de puertas pivotantes de panel de aluminio de **Ilitia — Puertas, ventanas y más**.
+Sitio web de **Puertas Exclusivas**, la línea de puertas pivotantes de panel de aluminio de **Ilitia — Puertas, ventanas y más**.
 
 Es una página animada y responsiva. Muestra proyectos reales y tiene un configurador interactivo para que el cliente diseñe su puerta y la cotice por WhatsApp en un clic.
 
